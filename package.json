@@ -1,0 +1,23 @@
+{
+  "name": "quantum-safe-kit-soroban",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.ts\"",
+    "typecheck": "tsc",
+    "build:contracts": "stellar contract build",
+    "check:testnet": "node scripts/testnet-check.ts"
+  },
+  "dependencies": {
+    "@noble/post-quantum": "0.8.1",
+    "@stellar/stellar-sdk": "17.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.8",
+    "typescript": "7.1.2"
+  }
+}
